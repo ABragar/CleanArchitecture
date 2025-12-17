@@ -1,1 +1,0 @@
-select * from "Payments" p where "PaymentId" = 'premiumtestintroductory'

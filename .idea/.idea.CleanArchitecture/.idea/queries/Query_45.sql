@@ -1,1 +1,0 @@
-select count(*) from "Payments" where "Store" = 'Solidgate'

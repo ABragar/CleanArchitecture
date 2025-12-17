@@ -1,1 +1,0 @@
-select "ProfileId", "FromWebFunnel" from "Users"

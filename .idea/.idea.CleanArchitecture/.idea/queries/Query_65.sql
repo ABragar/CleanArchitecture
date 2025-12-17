@@ -1,1 +1,0 @@
-select *from "Users" where "ProfileId" = 33191

@@ -1,1 +1,0 @@
-select * from "AspNetUsers" where "ProfileId" = 9

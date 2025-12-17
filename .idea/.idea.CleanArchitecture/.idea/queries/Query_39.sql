@@ -1,6 +1,0 @@
-select "ProductConfigs"."Id", "ProductId", l."Text" as Label, L2."Text" as Description, L3."Text" as Price, L4."Text" as Title  from "ProductConfigs"
-                                                                                                                            JOIN public."Translations" L on "ProductConfigs"."LabelId" = L."LocalizableId"
-                                                                                                                            JOIN public."Translations" L2 on L2."LocalizableId" = "ProductConfigs"."DescriptionId"
-                                                                                                                            JOIN public."Translations" L3 on L3."LocalizableId" = "ProductConfigs"."PriceId"
-                                                                                                                            JOIN public."Translations" L4 on L4."LocalizableId" = "ProductConfigs"."TitleId"
-order by "Id"

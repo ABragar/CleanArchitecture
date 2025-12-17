@@ -1,1 +1,0 @@
-select * from "SpecialOffers" where "Id" = 9612

@@ -1,1 +1,0 @@
-select * from "Localizables" where "Id" = 719

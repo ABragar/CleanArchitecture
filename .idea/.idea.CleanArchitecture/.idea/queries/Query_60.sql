@@ -1,1 +1,0 @@
-select * from "Payments" where "TransactionId" = '2000000861798107'
