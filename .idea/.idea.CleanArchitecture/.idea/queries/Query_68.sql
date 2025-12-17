@@ -1,0 +1,1 @@
+select * from "Users" where "Email" = '9xxj6@indigobook.com';

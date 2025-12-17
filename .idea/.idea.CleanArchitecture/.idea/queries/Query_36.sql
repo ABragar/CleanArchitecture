@@ -1,0 +1,1 @@
+select * from "AspNetUsers" where "ProfileId" = 17586351
